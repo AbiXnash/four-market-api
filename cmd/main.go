@@ -18,6 +18,7 @@ func init() {
 
 func main() {
 	err := db.ConnectTurso()
+
 	if err != nil {
 		panic(err)
 	}
